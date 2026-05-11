@@ -2,10 +2,15 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="rgb_red">#FF0000</color>
-    <color name="rgb_green">#00FF00</color>
-    <color name="rgb_blue">#0000FF</color>
-    <color name="dark_bg">#121212</color>
-    <color name="neon_purple">#BC13FE</color>
-    <color name="neon_cyan">#00FFFF</color>
+    <color name="cyber_bg">#050510</color>
+    <color name="cyber_surface">#0D0D1A</color>
+    <color name="cyber_card">#0A0A18</color>
+    <color name="cyber_cyan">#00F5FF</color>
+    <color name="cyber_magenta">#FF00FF</color>
+    <color name="cyber_purple">#BC13FE</color>
+    <color name="cyber_green">#00FF41</color>
+    <color name="cyber_yellow">#FFE600</color>
+    <color name="cyber_stroke">#1A1A3A</color>
+    <color name="cyber_text_dim">#4A4A7A</color>
+    <color name="cyber_text_mid">#8888BB</color>
 </resources>
